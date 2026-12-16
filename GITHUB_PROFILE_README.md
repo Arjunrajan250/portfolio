@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ ARJUN R
-### Front-End Developer &bull; UI Architect &bull; Cybersecurity Consoles
+### Software Engineer &bull; UI Architect &bull; Cybersecurity Consoles
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&height=40&lines=Building+Mission-Critical+Cybersecurity+Platforms;SIEM+%2F+SOAR+%2F+UEBA+Telemetry+%26+SOC+Triage;Three.js+WebGL+3D+%2B+D3.js+Force+Topology;Tactical+C4ISR+Surveillance+%26+Voice+AI;Pixel-Precision+Engineering+Meets+Performance" alt="Typing Subtitle" />
@@ -30,13 +30,13 @@
 ### 🛰️ Telemetry & Engineering Overview
 
 ```yaml
-[SYSTEM]       Innspark Solutions • Front-End Developer & UI Architect
+[SYSTEM]       Innspark Solutions • Software Engineer
 [STATUS]       🟢 Active — Engineering Defensive-Grade Web Applications
 [CORE DOMAIN]  SIEM / SOAR / UEBA Telemetry • Real-Time WebGL 3D • Tactical C4ISR
 [MISSION]      "Pixel-precision engineering meets zero-latency telemetry."
 ```
 
-- 🛡️ **Mission-Critical Systems:** Front-End Developer building SIEM incident correlation, SOAR orchestration playbooks, UEBA behavioral graph visualizers, and national 1930 cyber fraud triage workflows.
+- 🛡️ **Mission-Critical Systems:** Software Engineer building SIEM incident correlation, SOAR orchestration playbooks, UEBA behavioral graph visualizers, and national 1930 cyber fraud triage workflows.
 - 🔮 **Advanced Data Viz & 3D:** Interactive Three.js WebGL shaders, D3.js v7 force-directed network topologies, and Leaflet geospatial GIS platforms.
 - ⚡ **Stream Processing:** Zero-disk stdout stream extraction via Node.js pipes (`child.stdout.pipe(res)`) and real-time Supabase state synchronization.
 - 🔒 **Zero Data Leakage:** Strict client-side confidentiality boundaries, hardened state access, and air-gapped UX principles.
